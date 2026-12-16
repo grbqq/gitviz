@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitviz"
+version = "0.1.0"
+description = "Render a git repository's commit history as a terminal lane graph with stats"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Naim" }]
+keywords = ["git", "graph", "history", "terminal", "cli", "visualization"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.scripts]
+gitviz = "gitviz.cli:main"
+
+[tool.setuptools]
+packages = ["gitviz"]
